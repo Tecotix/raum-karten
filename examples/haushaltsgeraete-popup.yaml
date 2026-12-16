@@ -1,0 +1,26 @@
+# Haushaltsgeräte-Popup: m3-popup-card mit der Geräte-Übersicht als Inhalt.
+# Geräte erscheinen, wenn sie das Label "haushaltsgeraet" tragen.
+type: custom:m3-popup-card
+hash: "#haushaltsgeraete"
+width: 620px
+mobile_height: 92dvh
+cards:
+  - type: custom:geraete-uebersicht-card
+    geraete_label: haushaltsgeraet
+    # titel: Haushaltsgeräte
+    # exclude_label: no_dboard
+    # offline_zeigen: false
+    # Räume, in die Saugroboter geschickt werden können (Bereichs-IDs):
+    # saug_raeume: [kueche, wohn_esszimmer, bad]
+    # Pro Sauger abweichend:
+    # saug_raeume_je_geraet:
+    #   vacuum.mova_e30_ultra: [kinderzimmer, bad]
+
+# Kachel, die das Popup öffnet:
+#
+# type: custom:m3-appliance-card
+# name: Haushaltsgeräte
+# icon: mdi:washing-machine
+# tap_action:
+#   action: navigate
+#   navigation_path: "#haushaltsgeraete"
