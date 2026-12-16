@@ -1,0 +1,24 @@
+# Raum-Popup: m3-popup-card mit der Raum-Übersicht als Inhalt.
+# Für jeden Raum kopieren und hash + area anpassen.
+type: custom:m3-popup-card
+hash: "#wohn-esszimmer"
+width: 560px
+mobile_height: auto
+cards:
+  - type: custom:raum-uebersicht-card
+    area: wohn_esszimmer
+    # raum_icon: mdi:sofa
+    # exclude_label: no_dboard
+    # zentral_label: haushaltsgeraet
+    # zeige_geraete: true
+    # zeige_medien: false
+    # mit_schaltern: false
+
+# Knopf, der das Popup öffnet:
+#
+# type: custom:m3-button-card
+# name: Wohn-Esszimmer
+# icon: mdi:sofa
+# tap_action:
+#   action: navigate
+#   navigation_path: "#wohn-esszimmer"
